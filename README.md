@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=000000&height=300&<img width="100%" src="hero.svg" alt="Haziq Ishak" />&fontSize=70&fontColor=00FF9C&stroke=00D4FF&strokeWidth=2&animation=twinkling&desc=CYBERSECURITY%20IN%20PROGRESS&descAlignY=72&descSize=20" />
+<img width="100%" src="hero.svg" alt="Haziq Ishak" />
 
 <div align="center">
 
@@ -63,3 +63,57 @@ goal      : Cybersecurity Specialist
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Haziq1702&theme=radical" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Haziq1702&theme=radical" />
+
+<img src="https://streak-stats.demolab.com?user=Haziq1702&background=000000&ring=00FF9C&fire=FF0040&currStreakLabel=00FF9C&sideLabels=00D4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&hide_border=true" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Haziq1702&bg_color=000000&color=00ff9c&line=00d4ff&point=ffffff&area=true&hide_border=true" />
+
+</div>
+
+<a name="game"></a>
+## 🎮 Boss Fight
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=140&text=THE%20HACKER%20HAS%20ARRIVED&fontSize=40&fontColor=FF0040&animation=blinking" />
+
+<details>
+<summary><h2>▶️ START BATTLE</h2></summary>
+
+### 👹 The hacker sends you a suspicious link!
+
+<details>
+<summary><h3>🖱️ Click the link</h3></summary>
+
+# 💀 GAME OVER 💀
+
+</details>
+
+<details>
+<summary><h3>💣 Report it and launch the Cyber Bomb</h3></summary>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=220&text=KABOOOOM!!!&fontSize=90&fontColor=FF6B00&animation=twinkling" />
+
+# 💥🔥☄️💥☄️🔥💥
+## 🏆 VICTORY! SYSTEM SECURED 🏆
+
+</details>
+</details>
+
+</div>
+
+## 🏆 Achievements
+
+- ⭐ Created my first GitHub profile README
+
+<a name="contact"></a>
+## 📫 Contact
+
+<div align="center">
+
+<a href="mailto:haziqishak17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-haziqishak17@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF9C" /></a>
+<a href="https://www.linkedin.com/in/haziq-ishak-5304b3438"><img src="https://img.shields.io/badge/LINKEDIN-Haziq_Ishak-000000?style=for-the-badge" /></a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=150&section=footer&text=STAY%20SECURE&fontColor=00FF9C&fontSize=30&animation=twinkling" />
